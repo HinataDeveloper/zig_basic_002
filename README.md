@@ -1,2 +1,3 @@
-# zig_basic_002
-Learning Zig Programming Language in basic level
+# Learning Zig Programming Language in basic level
+
+## You can find all my practices in snapshots folder
